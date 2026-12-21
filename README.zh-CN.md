@@ -33,3 +33,9 @@ KCRL 提议，如果训练者明确接受了互惠约定，并在训练中实质
 从 [案例](CASES.zh-CN.md) 中挑一个，只改一个事实，看结论是否改变。请指出对应条文，试着提出更好的规则。我们尤其需要能揭示小团队负担、大企业规避空间或模型无法独立验证的案例。详见 [参与讨论](CONTRIBUTING.md)。
 
 [设计依据](DESIGN.md) 列出借鉴的协议与未决问题。草案尚未获得标准组织认可。
+
+## 参与与转载
+
+[发起讨论](https://github.com/Rainpious/KCRL/issues/new/choose) · [查看已有讨论](https://github.com/Rainpious/KCRL/issues)
+
+本仓库原创文稿采用 [CC BY 4.0](LICENSE.md)，欢迎署名转载、翻译和改编。该许可只覆盖文稿。KCRL 仍是讨论中的制度提案。

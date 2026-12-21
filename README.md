@@ -33,3 +33,9 @@ A person writing a report keeps control of the report. A small lab and a large v
 Start with [the cases](CASES.md). Pick one fact that changes the outcome, identify the clause and propose a better rule. We especially welcome cases where a requirement harms a small contributor, creates an escape route for a large operator or leaves a model impossible to verify. [How to contribute](CONTRIBUTING.md).
 
 The [design notes](DESIGN.md) explain what KCRL borrows from existing licenses and what remains unsettled. No approval by a standards body is claimed.
+
+## Discuss and reuse
+
+[Open an issue](https://github.com/Rainpious/KCRL/issues/new/choose) · [See current discussions](https://github.com/Rainpious/KCRL/issues)
+
+The original text in this repository is available under [CC BY 4.0](LICENSE.md). Share, translate or adapt it with attribution. This license covers the writing. KCRL remains a proposal.
